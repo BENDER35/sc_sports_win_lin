@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+2091c707257f6e1a55ceaa8710bf314a9c72a9a11d521d29f0201de1575a8b9f  sc_sports_win_lin_v1.0.0.zip
+022bd014ed68ab447bb4e9f24032307a6fc259c02f3aa26ef2e95470674683f9  install_sports.ps1
